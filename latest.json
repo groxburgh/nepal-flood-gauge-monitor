@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T16:34:06.523545+00:00",
+  "checked_at": "2026-12-06T22:55:03.653334+00:00",
   "corridor": [
     {
       "id": 4913,
@@ -34,9 +34,9 @@
       "label": "Trishuli Khola at Dhunche",
       "role": "tributary",
       "state": "OK",
-      "age_min": 19,
-      "value": 1.90569972992,
-      "reading_time": "2026-12-06T16:15:00+00:00",
+      "age_min": 20,
+      "value": 1.90599966049,
+      "reading_time": "2026-12-06T22:35:00+00:00",
       "dhm_status": "BELOW WARNING LEVEL",
       "dhm_trend": "STEADY",
       "warning_level": "3.2",
@@ -90,7 +90,7 @@
       "label": "Trishuli at Galchi",
       "role": "mainstem",
       "state": "SILENT",
-      "age_min": 2919,
+      "age_min": 3300,
       "value": 358.738891602,
       "reading_time": "2026-12-04T15:55:00+00:00",
       "dhm_status": "BELOW WARNING LEVEL",
@@ -104,9 +104,9 @@
       "label": "Trishuli River at Kali Khola",
       "role": "mainstem",
       "state": "OK",
-      "age_min": 19,
-      "value": 2.00299835205,
-      "reading_time": "2026-12-06T16:15:00+00:00",
+      "age_min": 20,
+      "value": 2.12999916077,
+      "reading_time": "2026-12-06T22:35:00+00:00",
       "dhm_status": "BELOW WARNING LEVEL",
       "dhm_trend": "STEADY",
       "warning_level": "10.8",
@@ -130,9 +130,9 @@
   ],
   "national": {
     "total": 334,
-    "OK": 150,
-    "LATE": 8,
-    "SILENT": 8,
+    "OK": 145,
+    "LATE": 10,
+    "SILENT": 11,
     "NO DATA": 168
   },
   "source": "https://www.dhm.gov.np/hydrology/floodMonitoring"
