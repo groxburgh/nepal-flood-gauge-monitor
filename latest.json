@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T09:35:57.023163+00:00",
+  "checked_at": "2026-12-14T01:20:03.727640+00:00",
   "corridor": [
     {
       "id": 4913,
@@ -34,9 +34,9 @@
       "label": "Trishuli Khola at Dhunche",
       "role": "tributary",
       "state": "SILENT",
-      "age_min": 621,
-      "value": 1.92769956589,
-      "reading_time": "2026-12-12T23:15:00+00:00",
+      "age_min": 375,
+      "value": 1.90939950943,
+      "reading_time": "2026-12-13T19:05:00+00:00",
       "dhm_status": "BELOW WARNING LEVEL",
       "dhm_trend": "STEADY",
       "warning_level": "3.2",
@@ -104,9 +104,9 @@
       "label": "Trishuli River at Kali Khola",
       "role": "mainstem",
       "state": "SILENT",
-      "age_min": 621,
-      "value": 2.26099967957,
-      "reading_time": "2026-12-12T23:15:00+00:00",
+      "age_min": 375,
+      "value": 2.31299972534,
+      "reading_time": "2026-12-13T19:05:00+00:00",
       "dhm_status": "BELOW WARNING LEVEL",
       "dhm_trend": "STEADY",
       "warning_level": "10.8",
@@ -130,10 +130,10 @@
   ],
   "national": {
     "total": 335,
-    "OK": 50,
-    "LATE": 0,
-    "SILENT": 112,
-    "NO DATA": 173
+    "OK": 48,
+    "LATE": 1,
+    "SILENT": 110,
+    "NO DATA": 176
   },
   "source": "https://www.dhm.gov.np/hydrology/floodMonitoring"
 }
