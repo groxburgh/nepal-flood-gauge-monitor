@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T18:20:59.584383+00:00",
+  "checked_at": "2026-12-18T22:23:36.816982+00:00",
   "corridor": [
     {
       "id": 4913,
@@ -34,7 +34,7 @@
       "label": "Trishuli Khola at Dhunche",
       "role": "tributary",
       "state": "SILENT",
-      "age_min": 2726,
+      "age_min": 2969,
       "value": 1.88559961319,
       "reading_time": "2026-12-16T20:55:00+00:00",
       "dhm_status": "BELOW WARNING LEVEL",
@@ -90,7 +90,7 @@
       "label": "Trishuli at Galchi",
       "role": "mainstem",
       "state": "SILENT",
-      "age_min": 3486,
+      "age_min": 3729,
       "value": 358.312316895,
       "reading_time": "2026-12-16T08:15:00+00:00",
       "dhm_status": "BELOW WARNING LEVEL",
@@ -104,9 +104,9 @@
       "label": "Trishuli River at Kali Khola",
       "role": "mainstem",
       "state": "OK",
-      "age_min": 16,
-      "value": 2.19799995422,
-      "reading_time": "2026-12-18T18:05:00+00:00",
+      "age_min": 19,
+      "value": 2.10199928284,
+      "reading_time": "2026-12-18T22:05:00+00:00",
       "dhm_status": "BELOW WARNING LEVEL",
       "dhm_trend": "FALLING",
       "warning_level": "10.8",
@@ -130,8 +130,8 @@
   ],
   "national": {
     "total": 335,
-    "OK": 147,
-    "LATE": 7,
+    "OK": 144,
+    "LATE": 10,
     "SILENT": 14,
     "NO DATA": 167
   },
