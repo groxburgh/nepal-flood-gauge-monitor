@@ -26,3 +26,5 @@ fetched_at_utc,station_id,station,event,detail
 2026-12-16T17:31:21.840809+00:00,5705,Trishuli at Galchi,STATE,OK -> SILENT
 2026-12-16T23:32:35.368835+00:00,4657,Trishuli Khola at Dhunche,STATE,OK -> LATE
 2026-12-17T03:29:42.442668+00:00,4657,Trishuli Khola at Dhunche,STATE,LATE -> SILENT
+2026-12-20T00:49:37.675259+00:00,4657,Trishuli Khola at Dhunche,STATE,SILENT -> NO DATA
+2026-12-20T00:49:37.675259+00:00,5705,Trishuli at Galchi,STATE,SILENT -> NO DATA
