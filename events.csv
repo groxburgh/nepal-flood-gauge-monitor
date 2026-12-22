@@ -31,3 +31,4 @@ fetched_at_utc,station_id,station,event,detail
 2026-12-21T07:09:14.122251+00:00,,DHM source,SOURCE ERROR,"HTTPSConnectionPool(host='www.dhm.gov.np', port=443): Max retries exceeded with url: /hydrology/floodMonitoring (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dhm.gov.np', port=443) at 0x7f1367836c90>, 'Connection to www.dhm.gov.np timed out. (connect timeout=60)'))"
 2026-12-21T23:47:20.357657+00:00,,DHM source,SOURCE ERROR,"HTTPSConnectionPool(host='www.dhm.gov.np', port=443): Max retries exceeded with url: /hydrology/floodMonitoring (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.dhm.gov.np', port=443) at 0x7fa637532cc0>, 'Connection to www.dhm.gov.np timed out. (connect timeout=60)'))"
 2026-12-22T06:35:10.617634+00:00,4781,Trishuli River at Kali Khola,STATE,OK -> SILENT
+2026-12-22T14:35:44.567506+00:00,4781,Trishuli River at Kali Khola,STATE,SILENT -> OK
