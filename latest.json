@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T21:15:30.713049+00:00",
+  "checked_at": "2026-12-25T01:43:33.118468+00:00",
   "corridor": [
     {
       "id": 4913,
@@ -104,9 +104,9 @@
       "label": "Trishuli River at Kali Khola",
       "role": "mainstem",
       "state": "OK",
-      "age_min": 21,
-      "value": 1.93400001526,
-      "reading_time": "2026-12-24T20:55:00+00:00",
+      "age_min": 19,
+      "value": 2.17999839783,
+      "reading_time": "2026-12-25T01:25:00+00:00",
       "dhm_status": "BELOW WARNING LEVEL",
       "dhm_trend": "STEADY",
       "warning_level": "10.8",
@@ -130,8 +130,8 @@
   ],
   "national": {
     "total": 335,
-    "OK": 147,
-    "LATE": 8,
+    "OK": 146,
+    "LATE": 9,
     "SILENT": 11,
     "NO DATA": 169
   },
