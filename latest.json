@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T19:39:37.350575+00:00",
+  "checked_at": "2026-12-26T23:35:30.810440+00:00",
   "corridor": [
     {
       "id": 4913,
@@ -104,11 +104,11 @@
       "label": "Trishuli River at Kali Khola",
       "role": "mainstem",
       "state": "OK",
-      "age_min": 5,
-      "value": 2.23599815369,
-      "reading_time": "2026-12-26T19:35:00+00:00",
+      "age_min": 11,
+      "value": 1.96399879456,
+      "reading_time": "2026-12-26T23:25:00+00:00",
       "dhm_status": "BELOW WARNING LEVEL",
-      "dhm_trend": "RISING",
+      "dhm_trend": "STEADY",
       "warning_level": "10.8",
       "danger_level": "12.1",
       "rise_m": null
@@ -130,9 +130,9 @@
   ],
   "national": {
     "total": 335,
-    "OK": 150,
-    "LATE": 8,
-    "SILENT": 8,
+    "OK": 148,
+    "LATE": 7,
+    "SILENT": 11,
     "NO DATA": 169
   },
   "source": "https://www.dhm.gov.np/hydrology/floodMonitoring"
