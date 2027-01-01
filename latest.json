@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T06:37:10.707723+00:00",
+  "checked_at": "2027-01-01T15:23:03.324114+00:00",
   "corridor": [
     {
       "id": 4913,
@@ -90,9 +90,9 @@
       "label": "Trishuli at Galchi",
       "role": "mainstem",
       "state": "OK",
-      "age_min": 32,
-      "value": 358.112121582,
-      "reading_time": "2027-01-01T06:05:00+00:00",
+      "age_min": 18,
+      "value": 358.092895508,
+      "reading_time": "2027-01-01T15:05:00+00:00",
       "dhm_status": "BELOW WARNING LEVEL",
       "dhm_trend": "STEADY",
       "warning_level": "367",
@@ -104,9 +104,9 @@
       "label": "Trishuli River at Kali Khola",
       "role": "mainstem",
       "state": "OK",
-      "age_min": 32,
-      "value": 2.12799835205,
-      "reading_time": "2027-01-01T06:05:00+00:00",
+      "age_min": 38,
+      "value": 2.23899841309,
+      "reading_time": "2027-01-01T14:45:00+00:00",
       "dhm_status": "BELOW WARNING LEVEL",
       "dhm_trend": "STEADY",
       "warning_level": "10.8",
@@ -130,9 +130,9 @@
   ],
   "national": {
     "total": 335,
-    "OK": 139,
-    "LATE": 12,
-    "SILENT": 15,
+    "OK": 146,
+    "LATE": 8,
+    "SILENT": 12,
     "NO DATA": 169
   },
   "source": "https://www.dhm.gov.np/hydrology/floodMonitoring"
