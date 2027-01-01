@@ -39,3 +39,4 @@ fetched_at_utc,station_id,station,event,detail
 2026-12-30T22:25:17.299961+00:00,,DHM source,SOURCE ERROR,"HTTPSConnectionPool(host='www.dhm.gov.np', port=443): Max retries exceeded with url: /hydrology/floodMonitoring (Caused by NewConnectionError(""HTTPSConnection(host='www.dhm.gov.np', port=443): Failed to establish a new connection: [Errno 111] Connection refused""))"
 2026-12-31T03:00:01.354675+00:00,,DHM source,SOURCE ERROR,"HTTPSConnectionPool(host='www.dhm.gov.np', port=443): Max retries exceeded with url: /hydrology/floodMonitoring (Caused by NewConnectionError(""HTTPSConnection(host='www.dhm.gov.np', port=443): Failed to establish a new connection: [Errno 111] Connection refused""))"
 2026-12-31T23:51:51.736368+00:00,,DHM source,SOURCE ERROR,500 Server Error: Internal Server Error for url: https://www.dhm.gov.np/hydrology/floodMonitoring
+2027-01-01T06:37:10.707723+00:00,5705,Trishuli at Galchi,STATE,NO DATA -> OK
